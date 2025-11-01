@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--O que vc tá fazendo aq ein? -->
+
+	
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palavra do Dia</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+	  margin: 0px;
+	      flex-direction: column;
+
+    }
+    h1 {
+      font-size: 3rem;
+	    font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="palavra"; title="my luv">oi, eu te amo bruna</h1>
+  <div> <img src="img/images.jpg" alt="Imagem 1"> </div>
+
+  <script>
+	function palavradodia() {
+		const cores = [
+			"Tomato",
+			"Orange",
+			"DodgerBlue",
+			"MediumSeaGreen",
+			"Gray",
+			"SlateBlue",
+			"Violet",
+			"LightGray"
+		];
+		
+		const emojis = [
+			"🔴",
+			"🟠",
+			"🔵",
+			"🟢",
+			"️⬛",
+			"🟣",
+			"🟥",
+			"⚙"
+		];
+		
+		const palavras = [
+			"oi, eu te amo bruna",
+		];
+		
+		const hoje = new Date();
+		const diaReferencia = new Date(2025, 4, 24);
+		const diffDias = Math.floor((hoje - diaReferencia)/(1000*60*60*24));
+		const index = diffDias % palavras.length;
+		
+		
+		document.getElementById('palavra').textContent = palavras[index];
+		
+		
+		return palavras[index];
+	};
+	
+
+		document.title = palavradodia();
+  </script>
+
+</body>
+</html>
